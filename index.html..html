@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Portofolio Hendri</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            color: #222;
+        }
+
+        header {
+            background: #142d4e;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h2 {
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #142d4e, #2563a6);
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .foto {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 4px solid white;
+            object-fit: cover;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        .tombol {
+            display: inline-block;
+            background: #38bdf8;
+            color: #142d4e;
+            padding: 12px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 60px 10%;
+        }
+
+        section h2 {
+            text-align: center;
+            color: #142d4e;
+            margin-bottom: 30px;
+        }
+
+        .tentang {
+            text-align: center;
+            line-height: 1.8;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .data {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px #00000010;
+            max-width: 700px;
+            margin: auto;
+        }
+
+        .data p {
+            margin: 12px 0;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 4px 15px #00000010;
+        }
+
+        .card h3 {
+            color: #2563a6;
+            margin-bottom: 12px;
+        }
+
+        .kontak {
+            text-align: center;
+            line-height: 2;
+        }
+
+        footer {
+            background: #142d4e;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 5px;
+            }
+
+            .hero h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <h2>Portofolio</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#tentang">Tentang</a>
+            <a href="#data">Data Diri</a>
+            <a href="#keahlian">Keahlian</a>
+            <a href="#kontak">Kontak</a>
+        </nav>
+    </header>
+
+    <!-- Halaman Utama -->
+    <div class="hero" id="home">
+        <img src="c:\Users\User\Pictures\Auralys\Auralys-Poster-20261120-140025.png"alt="Foto profil"
+             class="foto">
+
+        <h1>Halo, Saya HENDRI PUTRA SANJAYA</h1>
+
+        <p>Mahasiswa Sistem Informasi</p>
+
+        <a href="#tentang" class="tombol">
+            Kenali Saya
+        </a>
+    </div>
+
+    <!-- Tentang Saya -->
+    <section id="tentang">
+        <h2>Tentang Saya</h2>
+
+        <div class="tentang">
+            <p>
+                Saya adalah mahasiswa Program Studi Sistem
+                Informasi yang memiliki minat dalam bidang
+                teknologi informasi,dan pengembangan website.
+            </p>
+
+            <p>
+                Saya senang mempelajari hal baru,
+                mengembangkan kemampuan, dan bekerja sama
+                dalam menyelesaikan suatu proyek.
+            </p>
+        </div>
+    </section>
+
+    <!-- Data Diri -->
+    <section id="data">
+        <h2>Data Diri</h2>
+
+        <div class="data">
+            <p><b>Nama:</b> HENDRI PUTRA SANJAYA</p>
+            <p><b>NPM:</b> 2671020104</p>
+            <p><b>Program Studi:</b> Sistem Informasi</p>
+            <p><b>Universitas:</b> UIN Raden Intan Lampung</p>
+            <p><b>Alamat:</b> Bandar Lampung</p>
+            <p><b>Email:</b> hendriputrasanjaya9@gmail.com</p>
+        </div>
+    </section>
+
+    <!-- Pendidikan -->
+    <section id="pendidikan">
+        <h2>Pendidikan</h2>
+
+        <div class="grid">
+            <div class="card">
+                <h3>SMA</h3>
+                <p>ILMU PENGETAHUAN SOSIAL</p>
+            </div>
+
+            <div class="card">
+                <h3>Perguruan Tinggi</h3>
+                <p>Sistem Informasi</p>
+                <p>UIN Raden Intan Lampung</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Keahlian -->
+    <section id="keahlian">
+        <h2>Keahlian</h2>
+
+        <div class="grid">
+            
+
+            <div class="card">
+                <h3>HTML & CSS</h3>
+                <p>Membuat dan mendesain
+                   website sederhana.</p>
+            </div>
+
+            <div class="card">
+                <h3>Microsoft Office</h3>
+                <p>Mengolah dokumen dan
+                   presentasi.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontak -->
+    <section id="kontak">
+        <h2>Hubungi Saya</h2>
+
+        <div class="kontak">
+            <p>Email: hendriputrasanjaya9@gmail.com</p>
+            <p>Instagram: @hhendriptra</p>
+            <p>WhatsApp: 087872629798</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>
+            &copy; 2026 HENDRI PUTRA SANJAYA.
+            Website Portofolio Pribadi.
+        </p>
+    </footer>
+
+</body>
+</html>
